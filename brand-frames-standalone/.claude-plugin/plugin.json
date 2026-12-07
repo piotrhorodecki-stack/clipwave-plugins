@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "brand-frames-standalone",
+  "displayName": "Brand Frames Standalone",
+  "version": "0.1.0",
+  "description": "Self-contained brand video plugin: copied HyperFrames 0.10.20 skills plus looks and starter cards for Iron Archives, Rose Skin Rituals and ClearBiz.",
+  "author": {
+    "name": "Piotr",
+    "url": "https://github.com/piotrhorodecki-stack"
+  },
+  "homepage": "https://github.com/heygen-com/hyperframes",
+  "repository": "https://github.com/piotrhorodecki-stack/clipwave-plugins",
+  "license": "Apache-2.0",
+  "keywords": [
+    "video",
+    "hyperframes",
+    "brand",
+    "shorts"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

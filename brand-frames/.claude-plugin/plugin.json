@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "brand-frames",
+  "displayName": "Brand Frames (HyperFrames)",
+  "version": "0.1.0",
+  "description": "Brand layer for HyperFrames videos: looks, rules and starter cards for Iron Archives, Rose Skin Rituals and ClearBiz.",
+  "author": {
+    "name": "Piotr",
+    "url": "https://github.com/piotrhorodecki-stack"
+  },
+  "homepage": "https://github.com/heygen-com/hyperframes",
+  "repository": "https://github.com/piotrhorodecki-stack/clipwave-plugins",
+  "license": "MIT",
+  "keywords": [
+    "video",
+    "hyperframes",
+    "brand",
+    "shorts"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

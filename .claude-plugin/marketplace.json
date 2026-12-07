@@ -144,6 +144,8 @@
       "keywords": ["church", "church-video", "faith", "event-invitation", "worship", "community-event", "christmas", "easter", "invitation-video", "ai-video", "mcp"],
       "homepage": "https://manymotions.com/mcp#church-event-video",
       "license": "MIT"
-    }
+    },
+    {"name": "brand-frames", "source": "./brand-frames", "description": "Brand layer for HyperFrames videos: looks, rules and starter cards for Iron Archives, Rose Skin Rituals and ClearBiz.", "category": "media", "keywords": ["video", "hyperframes", "brand", "shorts"], "license": "MIT"},
+    {"name": "brand-frames-standalone", "source": "./brand-frames-standalone", "description": "Self-contained brand video plugin: copied HyperFrames 0.10.20 skills plus looks and starter cards for Iron Archives, Rose Skin Rituals and ClearBiz.", "category": "media", "keywords": ["video", "hyperframes", "brand", "shorts"], "license": "Apache-2.0"}
   ]
 }
