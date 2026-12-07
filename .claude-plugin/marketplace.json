@@ -144,6 +144,15 @@
       "keywords": ["church", "church-video", "faith", "event-invitation", "worship", "community-event", "christmas", "easter", "invitation-video", "ai-video", "mcp"],
       "homepage": "https://manymotions.com/mcp#church-event-video",
       "license": "MIT"
+    },
+    {
+      "name": "brand-unslop",
+      "source": "./brand-unslop",
+      "description": "Turns AI-looking UI into on-brand design for Rose Skin Rituals and ClearBiz. Adapted from unslop by Damir Sokolovsky.",
+      "category": "design",
+      "keywords": ["design", "ui", "brand", "unslop"],
+      "homepage": "https://github.com/heydamir/unslop",
+      "license": "CC-BY-4.0"
     }
   ]
 }

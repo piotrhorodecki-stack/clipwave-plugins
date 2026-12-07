@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "brand-unslop",
+  "displayName": "Brand Unslop (Rose Skin Rituals + ClearBiz)",
+  "version": "0.1.0",
+  "description": "Turns AI-looking UI into on-brand design for Rose Skin Rituals and ClearBiz. Adapted from unslop by Damir Sokolovsky.",
+  "author": { "name": "Piotr", "url": "https://github.com/piotrhorodecki-stack" },
+  "homepage": "https://github.com/heydamir/unslop",
+  "repository": "https://github.com/piotrhorodecki-stack/clipwave-plugins",
+  "license": "CC-BY-4.0",
+  "keywords": ["design", "ui", "brand", "unslop"],
+  "icon": ".claude-plugin/icon.png"
+}
